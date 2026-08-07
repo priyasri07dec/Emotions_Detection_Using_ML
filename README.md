@@ -171,9 +171,9 @@ Emotion-Detection/
 
 ## 📸 Application Preview
 
-[!App_page](web_page.png)
+![App_page](web_page.png)
 
-[!App_page](web_page_result.png)
+![App_page](web_page_result.png)
 
 ---
 
